@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "usc_release_point": "119-154",
+    "titles_scanned": 49,
+    "total_div5_parts": 9708,
+    "total_ecfr_sections": 227294,
+    "total_sub_auth_blocks": 828,
+    "elapsed_s": 11.36,
+    "parser_fixes": [
+      "range_expansion_and_range_spans",
+      "appendix_meta_5a_pub_l_117_286",
+      "act_section_stop_boundary_and_exact_subsection_match",
+      "ampersand_separator",
+      "double_hyphen_range_split_and_resolved_kind_literal_check"
+    ]
+  },
+  "source_manifest_summary": {
+    "usc_release_point": "119-154",
+    "ecfr_reserved_titles": [
+      35
+    ],
+    "file_count": 50,
+    "total_bytes": 932851553
+  },
+  "div5_bucket_counts": [
+    [
+      "Clean-Active",
+      5283
+    ],
+    [
+      "Reserved-Part",
+      1351
+    ],
+    [
+      "Mixed_SubstRepealedWithLiving",
+      1131
+    ],
+    [
+      "Editorial-Drift_WithLiving",
+      730
+    ],
+    [
+      "Housekeeping-Only_PureAdmin",
+      227
+    ],
+    [
+      "Editorial-Drift_UnresolvedOnly",
+      209
+    ],
+    [
+      "No-USC-OtherAuth",
+      206
+    ],
+    [
+      "Housekeeping-Only_WithDrift",
+      187
+    ],
+    [
+      "Active-NoDIV5AUTH",
+      174
+    ],
+    [
+      "Editorial-Drift_StatusOnly",
+      66
+    ],
+    [
+      "No-USC-ChapterLevel",
+      36
+    ],
+    [
+      "Zero-Basis_Substantive_PlusOther",
+      28
+    ],
+    [
+      "No-USC-Unparsed",
+      19
+    ],
+    [
+      "Editorial-Drift_RecodifiedOnly",
+      17
+    ],
+    [
+      "Zero-Basis_Substantive_WithOtherAuth",
+      13
+    ],
+    [
+      "Zero-Basis_Substantive",
+      11
+    ],
+    [
+      "Housekeeping-Only_WithSubstRepealed",
+      10
+    ],
+    [
+      "Chapter-Level_WithHousekeeping",
+      6
+    ],
+    [
+      "Chapter-Level_WithDrift",
+      2
+    ],
+    [
+      "Continuation-NoAUTH",
+      2
+    ]
+  ],
+  "sub_auth_bucket_counts": [
+    [
+      "Clean-Active",
+      559
+    ],
+    [
+      "Mixed_SubstRepealedWithLiving",
+      96
+    ],
+    [
+      "Editorial-Drift_WithLiving",
+      64
+    ],
+    [
+      "No-USC-OtherAuth",
+      31
+    ],
+    [
+      "Editorial-Drift_UnresolvedOnly",
+      21
+    ],
+    [
+      "Housekeeping-Only_PureAdmin",
+      21
+    ],
+    [
+      "Editorial-Drift_StatusOnly",
+      10
+    ],
+    [
+      "No-USC-ChapterLevel",
+      5
+    ],
+    [
+      "Housekeeping-Only_WithDrift",
+      4
+    ],
+    [
+      "Chapter-Level_WithDrift",
+      4
+    ],
+    [
+      "Editorial-Drift_RecodifiedOnly",
+      3
+    ],
+    [
+      "Zero-Basis_Substantive",
+      3
+    ],
+    [
+      "Zero-Basis_Substantive_WithOtherAuth",
+      2
+    ],
+    [
+      "No-USC-Unparsed",
+      2
+    ],
+    [
+      "Zero-Basis_Substantive_PlusOther",
+      2
+    ],
+    [
+      "Chapter-Level_WithHousekeeping",
+      1
+    ]
+  ],
+  "editorial_drift_overlay": {
+    "div5_recodified_only": 17,
+    "div5_status_only": 66,
+    "div5_unresolved_only": 209,
+    "div5_living_with_editorial_or_missing": 730,
+    "div5_housekeeping_with_drift": 187,
+    "div5_mixed_with_true_literal_single_subst_repealed": 100,
+    "div5_mixed_with_true_literal_single_recodified_only": 10,
+    "total_drift_rows_exported": 1319
+  },
+  "verified_four_buckets": {
+    "bucket1_verified_orphans_total": 10,
+    "bucket1_div5": 10,
+    "bucket1_sub": 0,
+    "bucket2_statutory_savings_total": 8,
+    "bucket2_div5": 5,
+    "bucket2_sub": 3,
+    "bucket3_silent_recodification_total": 51,
+    "bucket3_div5": 47,
+    "bucket3_sub": 4,
+    "bucket4_editorial_drift_div5_rows": 1319
+  },
+  "sub_repealed_hits_count": 18,
+  "output_csv_checksums": [
+    {
+      "file": "bucket1_verified_orphans.csv",
+      "rows": 10,
+      "bytes": 4376,
+      "sha256": "1c2ea316ba5fa156f8bf4c203d9911f3ec29ad7f6287ecd1b51e6cdf856dadbb"
+    },
+    {
+      "file": "bucket2_statutory_savings.csv",
+      "rows": 8,
+      "bytes": 3711,
+      "sha256": "c2faf50c798e3a96424b3221976958f1c4c135fa982f9bf5baa60e62f79c6985"
+    },
+    {
+      "file": "bucket3_silent_recodification.csv",
+      "rows": 51,
+      "bytes": 23238,
+      "sha256": "d2e249e133243fe068b44562dc82c31187ff5e9a97420d36589de1f22e702e06"
+    },
+    {
+      "file": "bucket4_editorial_drift.csv",
+      "rows": 1319,
+      "bytes": 421261,
+      "sha256": "b7096d1957f088a76cb24967be216b5b0c1f684346d110f1f59a5ef6dbbc8c81"
+    },
+    {
+      "file": "per_title_summary.csv",
+      "rows": 50,
+      "bytes": 5232,
+      "sha256": "0badd10756135b3329b11a3537810a9d46b33926a3957c4a2364d7711ed2465c"
+    }
+  ]
+}

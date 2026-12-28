@@ -1,0 +1,51 @@
+cfr_title,cfr_title_name,reserved,xml_bytes,sections,clean_active,reserved_parts,mixed_parts,editorial_drift_recod_only,editorial_drift_status_only,editorial_drift_unresolved_only,editorial_drift_with_living,housekeeping_pure_admin,housekeeping_with_drift,housekeeping_with_subst_repealed,zero_basis_raw,no_usc_other_auth,no_usc_chapter_level,no_usc_unparsed,chapter_level_with_housekeeping,chapter_level_with_drift,active_no_div5_auth,continuation_no_auth,mixed_true_literal_subst_repealed,verified_bucket1_orphans_div5,verified_bucket2_savings_div5,verified_bucket3_silent_recod_div5
+1,General Provisions,False,484392,288,20,8,1,0,0,0,0,4,0,0,0,1,0,0,1,0,1,0,0,0,0,0
+2,Federal Financial Assistance,False,2962002,1563,64,74,8,1,0,8,6,9,2,0,0,7,0,1,1,0,0,0,0,0,0,0
+3,The President,False,32603,27,2,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Accounts,False,416271,222,16,3,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+5,Administrative Personnel,False,11927567,5406,168,134,4,0,4,1,66,14,5,1,0,10,1,1,1,0,10,0,0,0,0,1
+6,Domestic Security,False,2008421,589,10,4,5,0,1,0,4,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+7,Agriculture,False,41270517,17200,210,107,150,0,4,3,24,24,5,1,6,7,0,1,0,0,5,0,9,3,4,0
+8,Aliens and Nationality,False,5455769,985,108,6,3,0,0,0,15,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+9,Animals and Animal Products,False,7570841,2440,75,8,62,0,0,0,5,1,0,0,0,0,0,1,0,0,1,0,1,0,0,0
+10,Energy,False,20898445,5219,98,24,56,1,0,1,6,4,0,0,0,7,0,0,0,0,3,0,2,0,0,0
+11,Federal Elections,False,1673481,587,46,4,0,0,1,0,1,4,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+12,Banks and Banking,False,39427494,7197,329,55,48,0,0,1,7,4,0,0,0,1,0,0,0,0,6,0,6,0,0,0
+13,Business Credit and Assistance,False,4069657,1707,40,8,3,0,0,1,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+14,Aeronautics and Space,False,16142409,6364,139,28,11,3,0,0,10,0,1,0,0,1,25,1,2,1,4,0,3,0,0,0
+15,Commerce and Foreign Trade,False,13667327,2237,93,43,27,0,0,0,8,1,1,0,0,6,0,0,0,0,2,0,0,0,0,0
+16,Commercial Practices,False,6737357,2136,155,8,15,0,2,1,17,4,1,0,0,10,0,0,0,0,15,0,0,0,0,0
+17,Commodity and Securities Exchanges,False,17371241,3529,80,9,11,0,2,2,20,0,1,0,0,2,0,0,0,0,3,0,8,0,0,0
+18,Conservation of Power and Water Resources,False,7312830,2048,17,15,84,0,0,2,5,1,0,0,0,11,0,0,0,0,2,0,1,0,0,0
+19,Customs Duties,False,10713584,3174,56,7,16,0,0,0,3,0,0,0,0,1,0,0,0,0,1,0,8,0,0,0
+20,Employees' Benefits,False,14684295,5635,102,31,11,0,4,2,2,2,0,0,0,15,2,0,0,1,5,0,2,0,0,0
+21,Food and Drugs,False,21872046,8462,224,12,34,0,0,0,2,1,0,0,0,1,0,0,0,0,1,0,2,0,0,0
+22,Foreign Relations,False,6790045,3409,134,28,17,0,0,3,8,14,2,1,9,20,0,0,0,0,7,0,8,0,0,10
+23,Highways,False,3281139,987,50,11,10,0,0,0,2,0,0,0,0,0,0,0,0,0,2,0,2,0,0,0
+24,Housing and Urban Development,False,12497067,4877,115,25,20,0,0,0,16,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+25,Indians,False,6127375,4747,86,31,11,0,7,0,22,8,0,1,2,15,0,0,0,0,2,0,2,0,0,3
+26,Internal Revenue,False,88213868,6164,61,20,10,0,0,0,8,1,0,0,0,0,0,0,0,0,3,0,10,0,0,0
+27,"Alcohol, Tobacco Products and Firearms",False,7351884,3953,36,6,3,0,0,0,2,0,0,0,0,0,0,0,0,0,1,0,3,0,0,0
+28,Judicial Administration,False,10912643,3080,62,10,31,0,10,1,7,16,4,4,6,4,0,1,0,0,2,0,1,1,1,8
+29,Labor,False,28903277,7266,199,39,37,0,1,2,22,11,5,0,1,6,0,2,0,0,3,1,3,1,0,0
+30,Mineral Resources,False,10356094,5950,80,14,32,0,0,0,94,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+31,Money and Finance: Treasury,False,9877589,5398,137,25,19,0,0,6,11,7,1,0,0,5,0,0,0,0,2,0,0,0,0,0
+32,National Defense,False,12922438,3640,112,39,12,0,9,8,34,14,11,0,1,25,0,0,1,0,3,0,2,0,0,1
+33,Navigation and Navigable Waters,False,12151764,4655,92,11,14,0,2,1,26,2,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+34,Education,False,9412964,3257,86,33,9,0,0,1,7,3,0,0,0,1,0,0,0,0,1,0,1,0,0,0
+35,Reserved,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+36,"Parks, Forests, and Public Property",False,8100967,3106,100,27,12,2,3,6,16,6,1,0,8,3,2,0,0,0,5,0,3,0,0,8
+37,"Patents, Trademarks, and Copyrights",False,4689269,1331,58,10,1,0,0,1,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+38,"Pensions, Bonuses, and Veterans' Relief",False,9821997,2953,44,5,4,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+39,Postal Service,False,2288874,1129,75,4,7,0,0,0,9,1,0,0,0,0,0,0,0,0,7,0,0,0,0,0
+40,Protection of Environment,False,161620901,24688,223,28,80,1,3,0,38,6,0,0,0,9,0,0,0,0,2,1,1,0,0,0
+41,Public Contracts and Property Management,False,3803796,2938,99,39,1,0,0,41,8,5,4,0,0,2,0,2,0,0,5,0,0,0,0,0
+42,Public Health,False,23385659,7371,124,9,7,0,0,0,10,0,0,0,3,0,0,1,0,0,7,0,2,1,0,2
+43,Public Lands: Interior,False,9068242,5486,68,11,48,0,6,1,28,3,0,0,1,4,0,0,0,0,22,0,2,1,0,0
+44,Emergency Management and Assistance,False,2381401,943,21,33,30,0,0,0,5,3,0,0,0,4,0,0,0,0,1,0,0,0,0,0
+45,Public Welfare,False,13458673,5590,209,64,43,0,4,6,6,22,1,2,0,10,0,0,0,0,2,0,3,2,0,0
+46,Shipping,False,15907401,8430,144,32,11,0,0,12,24,1,0,0,1,4,4,5,0,0,4,0,6,0,0,1
+47,Telecommunication,False,19998186,5145,47,11,9,0,0,0,4,0,0,0,0,6,0,0,0,0,0,0,4,0,0,0
+48,Federal Acquisition Regulations System,False,20432952,11551,432,137,40,0,0,89,91,17,140,0,13,0,1,2,0,0,11,0,0,0,0,13
+49,Transportation,False,33404689,9007,302,47,31,9,1,8,8,2,2,0,1,5,0,0,0,0,15,0,3,1,0,0
+50,Wildlife and Fisheries,False,30256186,3228,35,13,33,0,2,1,17,4,0,0,0,1,0,0,0,0,0,0,1,0,0,0

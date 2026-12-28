@@ -1,0 +1,2 @@
+# Pure Python standard library only (zero third-party runtime dependencies).
+# Tested locally with Python 3.12.

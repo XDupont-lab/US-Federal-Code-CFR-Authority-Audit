@@ -1,0 +1,26 @@
+{
+  "title": "US-Federal-Code-CFR-Authority-Audit: Deterministic Audit of eCFR Authority Citations Against the U.S. Code (Release 119-154)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-28",
+  "description": "Reproducible audit of all 49 active titles of the Electronic Code of Federal Regulations (eCFR; Title 35 is Reserved; 9,708 DIV5 Parts, 227,294 sections, 828 non-DIV5 AUTH blocks) against all 58 USLM XML files of the United States Code (OLRC release point 119-154). Includes pure-Python scripts, SHA-256 source manifest covering 50 upstream files (932,851,553 bytes), methodology, limitations, and four-bucket CSV exports separating (1) 10 verified orphaned regulations/subparts, (2) 8 statutory savings / transitional regimes, (3) 51 silent recodifications/reclassifications/parallel operative statutes, and (4) 1,319 DIV5 rows of editorial and citation drift. Code is licensed MIT; documentation and aggregated outputs CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Dupont, Xander",
+      "orcid": "0009-0007-6708-5642"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "United States Code",
+    "eCFR",
+    "USLM XML",
+    "administrative law",
+    "statutory authority",
+    "editorial drift",
+    "recodification",
+    "Loper Bright",
+    "computational law"
+  ]
+}

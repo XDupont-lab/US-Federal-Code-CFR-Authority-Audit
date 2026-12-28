@@ -1,0 +1,5085 @@
+{
+  "high_interest_div5": [
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:Pub. L. 110-181 (Jan. 28, 2008), Section 1229 (122 Stat. 378-85), as amended, and Section 842 (122 Stat. 234-36), 10 U.S.C. 2302 note; and 5 U.S.C. 301.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [
+        "122 Stat",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [
+        [
+          "5",
+          "301"
+        ]
+      ],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        1,
+        0
+      ],
+      "rep_subst_sample": [
+        [
+          "10",
+          "2302",
+          1,
+          "Repealed. Pub. L. 116–283, div. A, title XVIII, § 1806(d), Jan. 1, 2021, 134 Stat. 4155]"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [
+        "10 U.S.C. 2302 note"
+      ],
+      "sub_repealed": [],
+      "title": 5,
+      "part": "9302",
+      "head": "PART 9302-REQUESTS FOR TESTIMONY OR THE PRODUCTION OF RECORDS IN A COURT OR OTHER PROCEEDINGS IN WHICH THE UNITED STATES IS NOT A PARTY",
+      "sec_count": 1,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:5 U.S.C. 301; 18 U.S.C. 707.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [
+        [
+          "5",
+          "301"
+        ]
+      ],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        1,
+        0
+      ],
+      "rep_subst_sample": [
+        [
+          "18",
+          "707",
+          1,
+          "Repealed. Pub. L. 116–260, div. O, title X, § 1002(3), Dec. 27, 2020, 134 Stat. 2155]"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "18",
+          "707",
+          1,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 116–260, div. O, title X, § 1002(3), Dec. 27, 2020, 134 Stat. 2155]"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 7,
+      "part": "8",
+      "head": "PART 8-4-H CLUB NAME AND EMBLEM",
+      "sec_count": 9,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:16 U.S.C. 3837-3837f; Pub. L. 103-75, Chapter 1, 107 Stat. 739, 742.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "107 Stat",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "3837...3837f",
+          0,
+          "Repealed. Pub. L. 113–79, title II, § 2703(a), Feb. 7, 2014, 128 Stat. 767"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 7,
+      "part": "623",
+      "head": "PART 623-EMERGENCY WETLANDS RESERVE PROGRAM",
+      "sec_count": 22,
+      "savings": {
+        "strong_savings_flag": true,
+        "strong_hits": [
+          "SEC1_P:prior to"
+        ]
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:16 U.S.C. 590p(b).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "590p",
+          0,
+          "Repealed. Pub. L. 104–127, title III, § 336(b)(1), Apr. 4, 1996, 110 Stat. 1006"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "16",
+          "590p",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 104–127, title III, § 336(b)(1), Apr. 4, 1996, 110 Stat. 1006"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 7,
+      "part": "631",
+      "head": "PART 631-GREAT PLAINS CONSERVATION PROGRAM",
+      "sec_count": 18,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:16 U.S.C. 3839bb-1.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "3839bb-1",
+          0,
+          "Repealed. Pub. L. 113–79, title II, § 2707(a), Feb. 7, 2014, 128 Stat. 769"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "16",
+          "3839bb-1",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 113–79, title II, § 2707(a), Feb. 7, 2014, 128 Stat. 769"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 7,
+      "part": "636",
+      "head": "PART 636-WILDLIFE HABITAT INCENTIVE PROGRAM",
+      "sec_count": 21,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:19 U.S.C. 3391(f).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "19",
+          "3391",
+          0,
+          "Repealed. Pub. L. 116–113, title VI, § 601, Jan. 29, 2020, 134 Stat. 78"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "19",
+          "3391",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 116–113, title VI, § 601, Jan. 29, 2020, 134 Stat. 78"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 7,
+      "part": "782",
+      "head": "PART 782-END-USE CERTIFICATE PROGRAM",
+      "sec_count": 20,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:16 U.S.C. 3838n-3838q.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "3838n...3838q",
+          0,
+          "Repealed. Pub. L. 113–79, title II, § 2705(a), Feb. 7, 2014, 128 Stat. 768"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 7,
+      "part": "1415",
+      "head": "PART 1415-GRASSLANDS RESERVE PROGRAM",
+      "sec_count": 20,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:16 U.S.C. 3838h-3838i.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "3838h...3838j",
+          0,
+          "Repealed. Pub. L. 113–79, title II, § 2704(a), Feb. 7, 2014, 128 Stat. 767"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 7,
+      "part": "1491",
+      "head": "PART 1491-FARM AND RANCH LANDS PROTECTION PROGRAM",
+      "sec_count": 12,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Sec. 4, 63 Stat. 111, as amended; 22 U.S.C. 2658.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "63 Stat"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "1",
+      "head": "PART 1-INSIGNIA OF RANK",
+      "sec_count": 3,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Sec. 509, 91 Stat. 859 (37 U.S.C. 801 Note); sec. 4, as amended, 63 Stat. 111 (22 U.S.C. 2658).",
+      "citations_parsed": 2,
+      "non_usc_authorities": [
+        "63 Stat",
+        "91 Stat"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 2,
+      "rep_subst_pos_vs_nonpos": [
+        1,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "37",
+          "801",
+          1,
+          "Repealed. Pub. L. 103–355, title VI, § 6001(a)(1), Oct. 13, 1994, 108 Stat. 3362]"
+        ],
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [
+        "37 U.S.C. 801 Note"
+      ],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "3a",
+      "head": "PART 3a-ACCEPTANCE OF EMPLOYMENT FROM FOREIGN GOVERNMENTS BY MEMBERS OF THE UNIFORMED SERVICES",
+      "sec_count": 8,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:22 U.S.C. 2658.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "9b",
+      "head": "PART 9b-REGULATIONS GOVERNING DEPARTMENT OF STATE PRESS BUILDING PASSES",
+      "sec_count": 8,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Sec. 4 of the Act of May 26, 1949, as amended (63 Stat. 111; 22 U.S.C. 2658); Pub. L. 94-141 (89 Stat. 765); 22 U.S.C. 1037; sec. 10 of E.O. 11636 (36 FR 24901).",
+      "citations_parsed": 2,
+      "non_usc_authorities": [
+        "63 Stat",
+        "89 Stat",
+        "E.O. 11636",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 2,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        2
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ],
+        [
+          "22",
+          "1037",
+          0,
+          "Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ],
+        [
+          "22",
+          "1037",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "16",
+      "head": "PART 16-FOREIGN SERVICE GRIEVANCE SYSTEM",
+      "sec_count": 15,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Secs. 206 and 801 of Foreign Service Act of 1980 (94 Stat. 2079, 2102); Sec. 4 of Act of May 26, 1949 (22 U.S.C. 2658).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "94 Stat",
+        "Act of 1980"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "19",
+      "head": "PART 19-BENEFITS FOR SPOUSES AND FORMER SPOUSES OF PARTICIPANTS IN THE FOREIGN SERVICE RETIREMENT AND DISABILITY SYSTEM",
+      "sec_count": 54,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:5 U.S.C. 301; 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [
+        [
+          "5",
+          "301"
+        ]
+      ],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "21",
+      "head": "PART 21-INDEMNIFICATION OF EMPLOYEES",
+      "sec_count": 1,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Sec. 4, 63 Stat. 111, as amended; 22 U.S.C. 2658.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "63 Stat"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "91",
+      "head": "PART 91-IMPORT CONTROLS",
+      "sec_count": 4,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Sec. 302, 60 Stat. 1001; 22 U.S.C. 842.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "60 Stat"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "842",
+          0,
+          "Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "842",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "101",
+      "head": "PART 101-ECONOMIC AND COMMERCIAL FUNCTIONS",
+      "sec_count": 4,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:22 U.S.C. 2658; 41 U.S.C. 701, et seq.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 1,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "41 U.S.C. 701 et seq"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "133",
+      "head": "PART 133-GOVERNMENTWIDE REQUIREMENTS FOR DRUG-FREE WORKPLACE (FINANCIAL ASSISTANCE)",
+      "sec_count": 32,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Hostage Relief Act of 1980 (Pub. L. 96-449 and sec. 4 of Act of 1949 (22 U.S.C. 2658)).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "Act of 1949",
+        "Act of 1980",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 22,
+      "part": "191",
+      "head": "PART 191-HOSTAGE RELIEF ASSISTANCE",
+      "sec_count": 19,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:86 Stat. 1295, 98 Stat. 3103 (25 U.S.C. 331 note).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "86 Stat",
+        "98 Stat"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "25",
+          "331",
+          0,
+          "Repealed. Pub. L. 106–462, title I, § 106(a)(1), Nov. 7, 2000, 114 Stat. 2007"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [
+        "25 U.S.C. 331 note"
+      ],
+      "sub_repealed": [],
+      "title": 25,
+      "part": "122",
+      "head": "PART 122-MANAGEMENT OF OSAGE JUDGMENT FUNDS FOR EDUCATION",
+      "sec_count": 11,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:5 U.S.C. 301. Interpret or apply 62 Stat. 18; 25 U.S.C. 331 note.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [
+        "62 Stat"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [
+        [
+          "5",
+          "301"
+        ]
+      ],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "25",
+          "331",
+          0,
+          "Repealed. Pub. L. 106–462, title I, § 106(a)(1), Nov. 7, 2000, 114 Stat. 2007"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [
+        "25 U.S.C. 331 note"
+      ],
+      "sub_repealed": [],
+      "title": 25,
+      "part": "158",
+      "head": "PART 158-OSAGE LANDS",
+      "sec_count": 8,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:25 U.S.C. 450f et seq.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 72,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        72
+      ],
+      "rep_subst_sample": [
+        [
+          "25",
+          "450g",
+          0,
+          "Repealed or Transferred. Pub. L. 100–472, title II, § 201(b)(1), Oct. 5, 1988, 102 Stat. 2289"
+        ],
+        [
+          "25",
+          "496",
+          0,
+          "Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792"
+        ],
+        [
+          "25",
+          "497",
+          0,
+          "Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792"
+        ],
+        [
+          "25",
+          "531...535",
+          0,
+          "Repealed. Aug. 13, 1954, ch. 732, § 12, 68 Stat. 721"
+        ],
+        [
+          "25",
+          "555",
+          0,
+          "Repealed. Aug. 13, 1954, ch. 732, § 9(c), 68 Stat. 721"
+        ],
+        [
+          "25",
+          "565",
+          0,
+          "Repealed. Pub. L. 117–261, § 2, Dec. 21, 2022, 136 Stat. 2393"
+        ],
+        [
+          "25",
+          "565a",
+          0,
+          "Repealed. Pub. L. 117–261, § 2, Dec. 21, 2022, 136 Stat. 2393"
+        ],
+        [
+          "25",
+          "565b",
+          0,
+          "Repealed. Pub. L. 117–261, § 2, Dec. 21, 2022, 136 Stat. 2393"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 860,
+      "editorial_statuses": {
+        "transferred": 121,
+        "omitted": 739
+      },
+      "editorial_sample": [
+        [
+          "25",
+          "450f",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "450h",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "450i",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "450j",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "450j-1",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "450j-2",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 25,
+      "part": "900",
+      "head": "PART 900-CONTRACTS UNDER THE INDIAN SELF-DETERMINATION AND EDUCATION ASSISTANCE ACT",
+      "sec_count": 227,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:18 U.S.C. 4203(a)(1) and 4204(a)(6).",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 2,
+      "rep_subst_pos_vs_nonpos": [
+        2,
+        0
+      ],
+      "rep_subst_sample": [
+        [
+          "18",
+          "4203",
+          1,
+          "Repealed. Pub. L. 98–473, title II, § 218(a)(5), Oct. 12, 1984, 98 Stat. 2027]"
+        ],
+        [
+          "18",
+          "4204",
+          1,
+          "Repealed. Pub. L. 98–473, title II, § 218(a)(5), Oct. 12, 1984, 98 Stat. 2027]"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "18",
+          "4203",
+          1,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 98–473, title II, § 218(a)(5), Oct. 12, 1984, 98 Stat. 2027]"
+        ],
+        [
+          "18",
+          "4204",
+          1,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 98–473, title II, § 218(a)(5), Oct. 12, 1984, 98 Stat. 2027]"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "2",
+      "head": "PART 2-PAROLE, RELEASE, SUPERVISION AND RECOMMITMENT OF PRISONERS, YOUTH OFFENDERS, AND JUVENILE DELINQUENTS",
+      "sec_count": 127,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:5 U.S.C. 301; 18 U.S.C. 3059.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [
+        [
+          "5",
+          "301"
+        ]
+      ],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        1,
+        0
+      ],
+      "rep_subst_sample": [
+        [
+          "18",
+          "3059",
+          1,
+          "Repealed. Pub. L. 107–273, div. A, title III, § 301(c)(2), Nov. 2, 2002, 116 Stat. 1781]"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "18",
+          "3059",
+          1,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 107–273, div. A, title III, § 301(c)(2), Nov. 2, 2002, 116 Stat. 1781]"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "7",
+      "head": "PART 7-REWARDS FOR CAPTURE OF ESCAPED FEDERAL PRISONERS",
+      "sec_count": 5,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:Secs. 802-804 of the Omnibus Crime Control and Safe Streets Act of 1968, 42 U.S.C. 3701, et seq., as amended (Pub. L. 90-351, as amended by Pub. L. 93-83, Pub. L. 93-415, Pub. L. 94-430, Pub. L. 94-503, Pub. L. 95-115, Pub. L. 96-157, and Pub. L. 98-473). Secs. 223(d), 226 and 228(e) of the Juvenile Justice and Delinquency Prevention Act of 1974, 42 U.S.C. 5601, et seq., as amended (Pub. L. 93-415, as amended by Pub. L. 94-503, Pub. L. 95-115, Pub. L. 96-509, and Pub. L. 98-473). Sec. 1407(F) of the Victims of Crime Act of 1984, 42 U.S.C. 10601, et seq. Pub. L. 98-473, 98 Stat. 2176.",
+      "citations_parsed": 3,
+      "non_usc_authorities": [
+        "98 Stat",
+        "Act of 1968",
+        "Act of 1974",
+        "Act of 1984",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 22,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        22
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "3701",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 602, Oct. 12, 1984, 98 Stat. 2077"
+        ],
+        [
+          "42",
+          "3724",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 604(c), Oct. 12, 1984, 98 Stat. 2079"
+        ],
+        [
+          "42",
+          "3734",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 605(c), Oct. 12, 1984, 98 Stat. 2080"
+        ],
+        [
+          "42",
+          "3760...3762",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1111(b)(1), Jan. 5, 2006, 119 Stat. 3101"
+        ],
+        [
+          "42",
+          "3785",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1155(3), Jan. 5, 2006, 119 Stat. 3114"
+        ],
+        [
+          "42",
+          "3789o",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609B(e), Oct. 12, 1984, 98 Stat. 2093"
+        ],
+        [
+          "42",
+          "3793a",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ],
+        [
+          "42",
+          "3793b",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ]
+      ],
+      "rep_recod_count": 6,
+      "rep_recod_sample": [
+        [
+          "42",
+          "3769...3769d",
+          0,
+          "See section 3791 of this title"
+        ],
+        [
+          "42",
+          "3781",
+          0,
+          "See section 10251 of Title 34"
+        ],
+        [
+          "42",
+          "3789a...3789c",
+          0,
+          "See section 10226(c) of Title 34"
+        ],
+        [
+          "42",
+          "3789h",
+          0,
+          "See section 10226(g) of Title 34"
+        ],
+        [
+          "42",
+          "3796gg-9",
+          0,
+          "See section 12511 of Title 34"
+        ],
+        [
+          "42",
+          "10606",
+          0,
+          "See section 3771 of Title 18"
+        ]
+      ],
+      "editorial_count": 331,
+      "editorial_statuses": {
+        "transferred": 326,
+        "omitted": 5
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "3702",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3711",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712a",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712b",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712c",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "18",
+      "head": "PART 18-OFFICE OF JUSTICE PROGRAMS HEARING AND APPEAL PROCEDURES",
+      "sec_count": 10,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:28 U.S.C. 534; Pub. L. 92-544, 86 Stat. 1115; 42 U.S.C. 3711 et seq.; Pub. L. 99-169, 99 Stat. 1002, 1008-1011, as amended by Pub. L. 99-569, 100 Stat. 3190, 3196; Pub. L. 101-515, as amended by Pub. L. 104-99, set out in the notes to 28 U.S.C. 534.; Pub. L. 117-159, 136 Stat. 1313, 1331.",
+      "citations_parsed": 3,
+      "non_usc_authorities": [
+        "100 Stat",
+        "136 Stat",
+        "86 Stat",
+        "99 Stat",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [
+        [
+          "28",
+          "534"
+        ]
+      ],
+      "rep_subst_count": 11,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        11
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "3724",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 604(c), Oct. 12, 1984, 98 Stat. 2079"
+        ],
+        [
+          "42",
+          "3734",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 605(c), Oct. 12, 1984, 98 Stat. 2080"
+        ],
+        [
+          "42",
+          "3760...3762",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1111(b)(1), Jan. 5, 2006, 119 Stat. 3101"
+        ],
+        [
+          "42",
+          "3785",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1155(3), Jan. 5, 2006, 119 Stat. 3114"
+        ],
+        [
+          "42",
+          "3789o",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609B(e), Oct. 12, 1984, 98 Stat. 2093"
+        ],
+        [
+          "42",
+          "3793a",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ],
+        [
+          "42",
+          "3793b",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ],
+        [
+          "42",
+          "3796aa-4",
+          0,
+          "Repealed. Pub. L. 103–322, title IV, § 40156(c)(5), Sept. 13, 1994, 108 Stat. 1924"
+        ]
+      ],
+      "rep_recod_count": 5,
+      "rep_recod_sample": [
+        [
+          "42",
+          "3769...3769d",
+          0,
+          "See section 3791 of this title"
+        ],
+        [
+          "42",
+          "3781",
+          0,
+          "See section 10251 of Title 34"
+        ],
+        [
+          "42",
+          "3789a...3789c",
+          0,
+          "See section 10226(c) of Title 34"
+        ],
+        [
+          "42",
+          "3789h",
+          0,
+          "See section 10226(g) of Title 34"
+        ],
+        [
+          "42",
+          "3796gg-9",
+          0,
+          "See section 12511 of Title 34"
+        ]
+      ],
+      "editorial_count": 234,
+      "editorial_statuses": {
+        "transferred": 229,
+        "omitted": 5
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "3711",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712a",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712b",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712c",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712d",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "20",
+      "head": "PART 20-CRIMINAL JUSTICE INFORMATION SYSTEMS",
+      "sec_count": 18,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:Secs. 801(a), 812(a), Omnibus Crime Control and Safe Streets Act of 1968, 42 U.S.C. 3701, et seq., as amended (Pub. L. 90-351, as amended by Pub. L. 93-83, Pub. L. 93-415, Pub. L. 94-430, Pub. L. 94-503, Pub. L. 95-115, Pub. L. 96-157, and Pub. L. 98-473); secs. 262(b), 262(d), Juvenile Justice and Delinquency Prevention Act of 1974, 42 U.S.C. 5601, et seq., as amended (Pub. L. 93-415, as amended by Pub. L. 94-503, Pub. L. 95-115, Pub. L. 99-509, and Pub. L. 98-473); and secs. 1407(a) and 1407(d) of the Victims of Crime Act of 1984, 42 U.S.C. 10601, et seq., Pub. L. 98-473; Pub. L. 101-410, 104 Stat. 890, as amended by Pub. L. 104-134, 110 Stat. 1321.",
+      "citations_parsed": 3,
+      "non_usc_authorities": [
+        "104 Stat",
+        "110 Stat",
+        "Act of 1968",
+        "Act of 1974",
+        "Act of 1984",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 22,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        22
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "3701",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 602, Oct. 12, 1984, 98 Stat. 2077"
+        ],
+        [
+          "42",
+          "3724",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 604(c), Oct. 12, 1984, 98 Stat. 2079"
+        ],
+        [
+          "42",
+          "3734",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 605(c), Oct. 12, 1984, 98 Stat. 2080"
+        ],
+        [
+          "42",
+          "3760...3762",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1111(b)(1), Jan. 5, 2006, 119 Stat. 3101"
+        ],
+        [
+          "42",
+          "3785",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1155(3), Jan. 5, 2006, 119 Stat. 3114"
+        ],
+        [
+          "42",
+          "3789o",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609B(e), Oct. 12, 1984, 98 Stat. 2093"
+        ],
+        [
+          "42",
+          "3793a",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ],
+        [
+          "42",
+          "3793b",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ]
+      ],
+      "rep_recod_count": 6,
+      "rep_recod_sample": [
+        [
+          "42",
+          "3769...3769d",
+          0,
+          "See section 3791 of this title"
+        ],
+        [
+          "42",
+          "3781",
+          0,
+          "See section 10251 of Title 34"
+        ],
+        [
+          "42",
+          "3789a...3789c",
+          0,
+          "See section 10226(c) of Title 34"
+        ],
+        [
+          "42",
+          "3789h",
+          0,
+          "See section 10226(g) of Title 34"
+        ],
+        [
+          "42",
+          "3796gg-9",
+          0,
+          "See section 12511 of Title 34"
+        ],
+        [
+          "42",
+          "10606",
+          0,
+          "See section 3771 of Title 18"
+        ]
+      ],
+      "editorial_count": 331,
+      "editorial_statuses": {
+        "transferred": 326,
+        "omitted": 5
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "3702",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3711",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712a",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712b",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712c",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "22",
+      "head": "PART 22-CONFIDENTIALITY OF IDENTIFIABLE RESEARCH AND STATISTICAL INFORMATION",
+      "sec_count": 12,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:42 U.S.C. 3701 through 3797y-4; 5 U.S.C. 301.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [
+        [
+          "5",
+          "301"
+        ]
+      ],
+      "living_broad_proc": [],
+      "rep_subst_count": 12,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        12
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "3701",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 602, Oct. 12, 1984, 98 Stat. 2077"
+        ],
+        [
+          "42",
+          "3724",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 604(c), Oct. 12, 1984, 98 Stat. 2079"
+        ],
+        [
+          "42",
+          "3734",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 605(c), Oct. 12, 1984, 98 Stat. 2080"
+        ],
+        [
+          "42",
+          "3760...3762",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1111(b)(1), Jan. 5, 2006, 119 Stat. 3101"
+        ],
+        [
+          "42",
+          "3785",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1155(3), Jan. 5, 2006, 119 Stat. 3114"
+        ],
+        [
+          "42",
+          "3789o",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609B(e), Oct. 12, 1984, 98 Stat. 2093"
+        ],
+        [
+          "42",
+          "3793a",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ],
+        [
+          "42",
+          "3793b",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ]
+      ],
+      "rep_recod_count": 5,
+      "rep_recod_sample": [
+        [
+          "42",
+          "3769...3769d",
+          0,
+          "See section 3791 of this title"
+        ],
+        [
+          "42",
+          "3781",
+          0,
+          "See section 10251 of Title 34"
+        ],
+        [
+          "42",
+          "3789a...3789c",
+          0,
+          "See section 10226(c) of Title 34"
+        ],
+        [
+          "42",
+          "3789h",
+          0,
+          "See section 10226(g) of Title 34"
+        ],
+        [
+          "42",
+          "3796gg-9",
+          0,
+          "See section 12511 of Title 34"
+        ]
+      ],
+      "editorial_count": 217,
+      "editorial_statuses": {
+        "transferred": 213,
+        "omitted": 4
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "3702",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3711",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712a",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712b",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712c",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "33",
+      "head": "PART 33-BUREAU OF JUSTICE ASSISTANCE GRANT PROGRAMS",
+      "sec_count": 28,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:Juvenile Justice and Delinquency Prevention Act of 1974, as amended, (42 U.S.C. 5601 et seq.).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "Act of 1974"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 10,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        10
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "5618",
+          0,
+          "Repealed. Pub. L. 96–509, § 9, Dec. 8, 1980, 94 Stat. 2753"
+        ],
+        [
+          "42",
+          "5619",
+          0,
+          "Repealed. Pub. L. 96–509, § 9, Dec. 8, 1980, 94 Stat. 2753"
+        ],
+        [
+          "42",
+          "5634...5639",
+          0,
+          "Repealed. Pub. L. 100–690, title VII, § 7263(a)(1)(B), Nov. 18, 1988, 102 Stat. 4443"
+        ],
+        [
+          "42",
+          "5712a...5712c",
+          0,
+          "Repealed. Pub. L. 102–586, § 3(g)(2)(A)–(C), Nov. 4, 1992, 106 Stat. 5025"
+        ],
+        [
+          "42",
+          "5712d",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1172(b), Jan. 5, 2006, 119 Stat. 3123"
+        ],
+        [
+          "42",
+          "5733",
+          0,
+          "Repealed. Pub. L. 102–586, § 3(g)(2)(E), Nov. 4, 1992, 106 Stat. 5025"
+        ],
+        [
+          "42",
+          "5741",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 656, Oct. 12, 1984, 98 Stat. 2124"
+        ],
+        [
+          "42",
+          "5774",
+          0,
+          "Repealed. Pub. L. 100–690, title VII, § 7286, Nov. 18, 1988, 102 Stat. 4460"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 82,
+      "editorial_statuses": {
+        "transferred": 82
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "5601",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "5602",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "5603",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "5611",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "5612",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "5613",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "34",
+      "head": "PART 34-OJJDP COMPETITION AND PEER REVIEW PROCEDURES",
+      "sec_count": 16,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:28 U.S.C. 509, 510; 42 U.S.C. 13031, 13032.",
+      "citations_parsed": 4,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [
+        [
+          "28",
+          "509"
+        ],
+        [
+          "28",
+          "510"
+        ]
+      ],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "13032",
+          0,
+          "Repealed. Pub. L. 110–401, title V, § 501(b)(1), Oct. 13, 2008, 122 Stat. 4251"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 1,
+      "editorial_statuses": {
+        "transferred": 1
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "13031",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [
+        [
+          "42",
+          "13032",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 110–401, title V, § 501(b)(1), Oct. 13, 2008, 122 Stat. 4251"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "81",
+      "head": "PART 81-CHILD ABUSE AND CHILD PORNOGRAPHY REPORTING DESIGNATIONS AND PROCEDURES, AND CHILD PORNOGRAPHY VICTIMS RESERVE",
+      "sec_count": 18,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:42 U.S.C. 13701 through 14223.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 16,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        16
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "13751...13758",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1154(b)(1), Jan. 5, 2006, 119 Stat. 3113"
+        ],
+        [
+          "42",
+          "13792",
+          0,
+          "Repealed. Pub. L. 105–277, div. A, § 101(f) [title VIII, § 301(d)], Oct. 21, 1998, 112 Stat. 2681–337, 2681–410"
+        ],
+        [
+          "42",
+          "13801",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1154(b)(2), Jan. 5, 2006, 119 Stat. 3113"
+        ],
+        [
+          "42",
+          "13802",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1154(b)(2), Jan. 5, 2006, 119 Stat. 3113"
+        ],
+        [
+          "42",
+          "13973",
+          0,
+          "Repealed. Pub. L. 113–4, title V, § 501(b)(1), Mar. 7, 2013, 127 Stat. 101"
+        ],
+        [
+          "42",
+          "14043...14043a-3",
+          0,
+          "Repealed. Pub. L. 113–4, title I, § 104(b), Mar. 7, 2013, 127 Stat. 76"
+        ],
+        [
+          "42",
+          "14043c-1...14043c-3",
+          0,
+          "Repealed. Pub. L. 113–4, title III, § 302, Mar. 7, 2013, 127 Stat. 84"
+        ],
+        [
+          "42",
+          "14043d-3",
+          0,
+          "Repealed. Pub. L. 113–4, title IV, § 402(b)(1), Mar. 7, 2013, 127 Stat. 95"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 222,
+      "editorial_statuses": {
+        "transferred": 192,
+        "omitted": 30
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "13701",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13702",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13703",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13704",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13705",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13706",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "91",
+      "head": "PART 91-GRANTS FOR CORRECTIONAL FACILITIES",
+      "sec_count": 30,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:42 U.S.C. 13811-13812; 42 U.S.C. 14091-14102.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 2,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        2
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "14100",
+          0,
+          "Repealed. Pub. L. 107–273, div. C, title I, § 11006(4), Nov. 2, 2002, 116 Stat. 1817"
+        ],
+        [
+          "42",
+          "14102",
+          0,
+          "Repealed. Pub. L. 112–189, § 2(b)(1), Oct. 5, 2012, 126 Stat. 1435"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 12,
+      "editorial_statuses": {
+        "transferred": 10,
+        "omitted": 2
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "13811",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13812",
+          "omitted",
+          0
+        ],
+        [
+          "42",
+          "14091",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "14092",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "14093",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "14094",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "92",
+      "head": "PART 92-OFFICE OF COMMUNITY ORIENTED POLICING SERVICES (COPS)",
+      "sec_count": 13,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:Secs. 12, 13, Vocational Rehabilitation Act Amendments of 1965 (29 U.S.C. 41a, 41b).",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 2,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        2
+      ],
+      "rep_subst_sample": [
+        [
+          "29",
+          "41a",
+          0,
+          "Repealed. Pub. L. 93–112, title V, § 500(a), Sept. 26, 1973, 87 Stat. 390"
+        ],
+        [
+          "29",
+          "41b",
+          0,
+          "Repealed. Pub. L. 93–112, title V, § 500(a), Sept. 26, 1973, 87 Stat. 390"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "29",
+          "41a",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 93–112, title V, § 500(a), Sept. 26, 1973, 87 Stat. 390"
+        ],
+        [
+          "29",
+          "41b",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 93–112, title V, § 500(a), Sept. 26, 1973, 87 Stat. 390"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 29,
+      "part": "1924",
+      "head": "PART 1924-SAFETY STANDARDS APPLICABLE TO WORKSHOPS AND REHABILITATION FACILITIES ASSISTED BY GRANTS",
+      "sec_count": 1,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:10 U.S.C. 133.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        1,
+        0
+      ],
+      "rep_subst_sample": [
+        [
+          "10",
+          "133",
+          1,
+          "Repealed. Pub. L. 114–328, div. A, title IX, § 901(a)(1), Dec. 23, 2016, 130 Stat. 2339]"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "10",
+          "133",
+          1,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 114–328, div. A, title IX, § 901(a)(1), Dec. 23, 2016, 130 Stat. 2339]"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 32,
+      "part": "142",
+      "head": "PART 142-COPYRIGHTED SOUND AND VIDEO RECORDINGS",
+      "sec_count": 5,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:16 U.S.C. 1, 3, 9a, 462(k).",
+      "citations_parsed": 4,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "9a",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "rep_recod_count": 3,
+      "rep_recod_sample": [
+        [
+          "16",
+          "1",
+          0,
+          "See sections 100101(a), 100301, and 100302(a)(1), (2), (b), (c) of Title 54"
+        ],
+        [
+          "16",
+          "3",
+          0,
+          "See section 1865(a) of Title 18"
+        ],
+        [
+          "16",
+          "462",
+          0,
+          "See section 1866(a) of Title 18"
+        ]
+      ],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "16",
+          "9a",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "literal_single_recod": [
+        [
+          "16",
+          "1",
+          0,
+          "repealed_recodified",
+          "See sections 100101(a), 100301, and 100302(a)(1), (2), (b), (c) of Title 54",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "3",
+          0,
+          "repealed_recodified",
+          "See section 1865(a) of Title 18",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "462",
+          0,
+          "repealed_recodified",
+          "See section 1866(a) of Title 18",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "8",
+      "head": "PART 8-LABOR STANDARDS APPLICABLE TO EMPLOYEES OF NATIONAL PARK SERVICE CONCESSIONERS",
+      "sec_count": 9,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:Secs. 1-3, 39 Stat. 535, as amended, sec. 1, 47 Stat. 1420, secs. 1, 2, 67 Stat. 495, 496; 16 U.S.C. 1, 1b, 1c, 2, 3, 9a E.O. 6166, June 10, 1933.",
+      "citations_parsed": 6,
+      "non_usc_authorities": [
+        "39 Stat",
+        "47 Stat",
+        "67 Stat",
+        "E.O. 6166"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "9a",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "rep_recod_count": 5,
+      "rep_recod_sample": [
+        [
+          "16",
+          "1",
+          0,
+          "See sections 100101(a), 100301, and 100302(a)(1), (2), (b), (c) of Title 54"
+        ],
+        [
+          "16",
+          "1b",
+          0,
+          "restated in section"
+        ],
+        [
+          "16",
+          "1c",
+          0,
+          "See sections 100501 and 100755 of Title 54"
+        ],
+        [
+          "16",
+          "2",
+          0,
+          "See section 100302(a)(3) of Title 54"
+        ],
+        [
+          "16",
+          "3",
+          0,
+          "See section 1865(a) of Title 18"
+        ]
+      ],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "16",
+          "9a",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "literal_single_recod": [
+        [
+          "16",
+          "1",
+          0,
+          "repealed_recodified",
+          "See sections 100101(a), 100301, and 100302(a)(1), (2), (b), (c) of Title 54",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "1b",
+          0,
+          "repealed_recodified",
+          "restated in section",
+          "Repealed or Transferred"
+        ],
+        [
+          "16",
+          "1c",
+          0,
+          "repealed_recodified",
+          "See sections 100501 and 100755 of Title 54",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "2",
+          0,
+          "repealed_recodified",
+          "See section 100302(a)(3) of Title 54",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "3",
+          0,
+          "repealed_recodified",
+          "See section 1865(a) of Title 18",
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "25",
+      "head": "PART 25-NATIONAL MILITARY PARKS; LICENSED GUIDE SERVICE REGULATIONS",
+      "sec_count": 5,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:National Historic Preservation Act of 1966, as amended, 16 U.S.C. 470 et seq., and E.O. 11593.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "Act of 1966",
+        "E.O. 11593"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 5,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        5
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "470a",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470h-5",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470o",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470w",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470x",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "rep_recod_count": 44,
+      "rep_recod_sample": [
+        [
+          "16",
+          "470-1",
+          0,
+          "See section 300101 of Title 54"
+        ],
+        [
+          "16",
+          "470a-1",
+          0,
+          "See section 307101(b) to (d) of Title 54"
+        ],
+        [
+          "16",
+          "470a-2",
+          0,
+          "See section 307101(e) of Title 54"
+        ],
+        [
+          "16",
+          "470b",
+          0,
+          "See sections 302901 and 302902 of Title 54"
+        ],
+        [
+          "16",
+          "470b-1",
+          0,
+          "See section 302903(b) of Title 54"
+        ],
+        [
+          "16",
+          "470c",
+          0,
+          "See section 302902(c) of Title 54"
+        ]
+      ],
+      "editorial_count": 1,
+      "editorial_statuses": {
+        "transferred": 1
+      },
+      "editorial_sample": [
+        [
+          "16",
+          "470",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "60",
+      "head": "PART 60-NATIONAL REGISTER OF HISTORIC PLACES",
+      "sec_count": 14,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:16 U.S.C. 470 et seq.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 5,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        5
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "470a",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470h-5",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470o",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470w",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470x",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "rep_recod_count": 44,
+      "rep_recod_sample": [
+        [
+          "16",
+          "470-1",
+          0,
+          "See section 300101 of Title 54"
+        ],
+        [
+          "16",
+          "470a-1",
+          0,
+          "See section 307101(b) to (d) of Title 54"
+        ],
+        [
+          "16",
+          "470a-2",
+          0,
+          "See section 307101(e) of Title 54"
+        ],
+        [
+          "16",
+          "470b",
+          0,
+          "See sections 302901 and 302902 of Title 54"
+        ],
+        [
+          "16",
+          "470b-1",
+          0,
+          "See section 302903(b) of Title 54"
+        ],
+        [
+          "16",
+          "470c",
+          0,
+          "See section 302902(c) of Title 54"
+        ]
+      ],
+      "editorial_count": 1,
+      "editorial_statuses": {
+        "transferred": 1
+      },
+      "editorial_sample": [
+        [
+          "16",
+          "470",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "61",
+      "head": "PART 61-PROCEDURES FOR STATE, TRIBAL, AND LOCAL GOVERNMENT HISTORIC PRESERVATION PROGRAMS",
+      "sec_count": 11,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:The National Historic Preservation Act of 1966, as amended (16 U.S.C. 470 et seq.); sec. 2124 of the Tax Reform Act of 1976, 90 Stat. 1918; E.O. 11593, 3 CFR part 75 (1971); sec. 2 of Reorganization Plan No. 3 of 1950 (64 Stat. 1262).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "64 Stat",
+        "90 Stat",
+        "Act of 1966",
+        "Act of 1976",
+        "E.O. 11593",
+        "Reorganization Plan"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 5,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        5
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "470a",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470h-5",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470o",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470w",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470x",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "rep_recod_count": 44,
+      "rep_recod_sample": [
+        [
+          "16",
+          "470-1",
+          0,
+          "See section 300101 of Title 54"
+        ],
+        [
+          "16",
+          "470a-1",
+          0,
+          "See section 307101(b) to (d) of Title 54"
+        ],
+        [
+          "16",
+          "470a-2",
+          0,
+          "See section 307101(e) of Title 54"
+        ],
+        [
+          "16",
+          "470b",
+          0,
+          "See sections 302901 and 302902 of Title 54"
+        ],
+        [
+          "16",
+          "470b-1",
+          0,
+          "See section 302903(b) of Title 54"
+        ],
+        [
+          "16",
+          "470c",
+          0,
+          "See section 302902(c) of Title 54"
+        ]
+      ],
+      "editorial_count": 1,
+      "editorial_statuses": {
+        "transferred": 1
+      },
+      "editorial_sample": [
+        [
+          "16",
+          "470",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "68",
+      "head": "PART 68-THE SECRETARY OF THE INTERIOR'S STANDARDS FOR THE TREATMENT OF HISTORIC PROPERTIES",
+      "sec_count": 3,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:Title X, National Parks and Recreation Act of 1978, Pub. L. 95-625 (16 U.S.C. 2501-2514); sec. 2 of Reorganization Plan No. 3 of 1950 (64 Stat. 1262).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "64 Stat",
+        "Act of 1978",
+        "Pub. L",
+        "Reorganization Plan"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "2514",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "rep_recod_count": 11,
+      "rep_recod_sample": [
+        [
+          "16",
+          "2503",
+          0,
+          "See section 200501 of Title 54"
+        ],
+        [
+          "16",
+          "2504",
+          0,
+          "See section 200502 of Title 54"
+        ],
+        [
+          "16",
+          "2505",
+          0,
+          "See section 200503 of Title 54"
+        ],
+        [
+          "16",
+          "2506",
+          0,
+          "See section 200504 of Title 54"
+        ],
+        [
+          "16",
+          "2507",
+          0,
+          "See section 200505 of Title 54"
+        ],
+        [
+          "16",
+          "2508",
+          0,
+          "See section 200506 of Title 54"
+        ]
+      ],
+      "editorial_count": 2,
+      "editorial_statuses": {
+        "omitted": 1,
+        "transferred": 1
+      },
+      "editorial_sample": [
+        [
+          "16",
+          "2501",
+          "omitted",
+          0
+        ],
+        [
+          "16",
+          "2502",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "72",
+      "head": "PART 72-URBAN PARK AND RECREATION RECOVERY ACT OF 1978",
+      "sec_count": 50,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:National Historic Preservation Act of 1966, as amended, 16 U.S.C. 470 et. seq.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "Act of 1966"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 5,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        5
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "470a",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470h-5",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470o",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470w",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ],
+        [
+          "16",
+          "470x",
+          0,
+          "Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
+        ]
+      ],
+      "rep_recod_count": 44,
+      "rep_recod_sample": [
+        [
+          "16",
+          "470-1",
+          0,
+          "See section 300101 of Title 54"
+        ],
+        [
+          "16",
+          "470a-1",
+          0,
+          "See section 307101(b) to (d) of Title 54"
+        ],
+        [
+          "16",
+          "470a-2",
+          0,
+          "See section 307101(e) of Title 54"
+        ],
+        [
+          "16",
+          "470b",
+          0,
+          "See sections 302901 and 302902 of Title 54"
+        ],
+        [
+          "16",
+          "470b-1",
+          0,
+          "See section 302903(b) of Title 54"
+        ],
+        [
+          "16",
+          "470c",
+          0,
+          "See section 302902(c) of Title 54"
+        ]
+      ],
+      "editorial_count": 1,
+      "editorial_statuses": {
+        "transferred": 1
+      },
+      "editorial_sample": [
+        [
+          "16",
+          "470",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "78",
+      "head": "PART 78-WAIVER OF FEDERAL AGENCY RESPONSIBILITIES UNDER SECTION 110 OF THE NATIONAL HISTORIC PRESERVATION ACT",
+      "sec_count": 5,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:66 Stat. 92 (18 U.S.C. 711).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "66 Stat"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        1,
+        0
+      ],
+      "rep_subst_sample": [
+        [
+          "18",
+          "711",
+          1,
+          "Repealed. Pub. L. 116–260, div. O, title X, § 1002(5), Dec. 27, 2020, 134 Stat. 2155]"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "18",
+          "711",
+          1,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 116–260, div. O, title X, § 1002(5), Dec. 27, 2020, 134 Stat. 2155]"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "271",
+      "head": "PART 271-USE OF “SMOKEY BEAR” SYMBOL",
+      "sec_count": 8,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Sec. 3(a), Pub. L. 91-513 as amended by sec. 122(b), Pub. L. 93-282; 84 Stat. 1241 (42 U.S.C. 242a(a)), as amended by 88 Stat. 132.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "84 Stat",
+        "88 Stat",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "242a",
+          0,
+          "Repealed. Pub. L. 106–310, div. B, title XXXII, § 3201(b)(1), Oct. 17, 2000, 114 Stat. 1190"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "42",
+          "242a",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 106–310, div. B, title XXXII, § 3201(b)(1), Oct. 17, 2000, 114 Stat. 1190"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 42,
+      "part": "2a",
+      "head": "PART 2a-PROTECTION OF IDENTITY-RESEARCH SUBJECTS",
+      "sec_count": 8,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Sec. 803, Pub. L. 96-398, 94 Stat. 1607-1608 (42 U.S.C. 242a).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "94 Stat",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "242a",
+          0,
+          "Repealed. Pub. L. 106–310, div. B, title XXXII, § 3201(b)(1), Oct. 17, 2000, 114 Stat. 1190"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "42",
+          "242a",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 106–310, div. B, title XXXII, § 3201(b)(1), Oct. 17, 2000, 114 Stat. 1190"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 42,
+      "part": "64a",
+      "head": "PART 64a-OBLIGATED SERVICE FOR MENTAL HEALTH TRAINEESHIPS",
+      "sec_count": 5,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:25 U.S.C. 458 et seq.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 71,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        71
+      ],
+      "rep_subst_sample": [
+        [
+          "25",
+          "496",
+          0,
+          "Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792"
+        ],
+        [
+          "25",
+          "497",
+          0,
+          "Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792"
+        ],
+        [
+          "25",
+          "531...535",
+          0,
+          "Repealed. Aug. 13, 1954, ch. 732, § 12, 68 Stat. 721"
+        ],
+        [
+          "25",
+          "555",
+          0,
+          "Repealed. Aug. 13, 1954, ch. 732, § 9(c), 68 Stat. 721"
+        ],
+        [
+          "25",
+          "565",
+          0,
+          "Repealed. Pub. L. 117–261, § 2, Dec. 21, 2022, 136 Stat. 2393"
+        ],
+        [
+          "25",
+          "565a",
+          0,
+          "Repealed. Pub. L. 117–261, § 2, Dec. 21, 2022, 136 Stat. 2393"
+        ],
+        [
+          "25",
+          "565b",
+          0,
+          "Repealed. Pub. L. 117–261, § 2, Dec. 21, 2022, 136 Stat. 2393"
+        ],
+        [
+          "25",
+          "565c",
+          0,
+          "Repealed. Pub. L. 117–261, § 2, Dec. 21, 2022, 136 Stat. 2393"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 841,
+      "editorial_statuses": {
+        "transferred": 102,
+        "omitted": 739
+      },
+      "editorial_sample": [
+        [
+          "25",
+          "458",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "458a",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "458b",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "458c",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "458d",
+          "transferred",
+          0
+        ],
+        [
+          "25",
+          "458e",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 42,
+      "part": "137",
+      "head": "PART 137-TRIBAL SELF-GOVERNANCE",
+      "sec_count": 266,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Pub. L. 95-93, sec. 806, 91 Stat. 630 (29 U.S.C. 801).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "91 Stat",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "29",
+          "801",
+          0,
+          "Repealed. Pub. L. 97–300, title I, § 184(a)(1), Oct. 13, 1982, 96 Stat. 1357"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "29",
+          "801",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 97–300, title I, § 184(a)(1), Oct. 13, 1982, 96 Stat. 1357"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 43,
+      "part": "32",
+      "head": "PART 32-GRANTS TO STATES FOR ESTABLISHING YOUNG ADULT CONSERVATION CORPS (YACC) PROGRAM",
+      "sec_count": 9,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:5 U.S.C. 552; 20 U.S.C. 1501 et seq.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [
+        [
+          "5",
+          "552"
+        ]
+      ],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "20",
+          "1501...1506",
+          0,
+          "Repealed. Pub. L. 111–340, title IV, § 401(a), Dec. 22, 2010, 124 Stat. 3604"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 45,
+      "part": "1700",
+      "head": "PART 1700-ORGANIZATION AND FUNCTIONS",
+      "sec_count": 5,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Housekeeping-Only_WithSubstRepealed",
+      "auth_text": "Authority:5 U.S.C. 552, 20 U.S.C. 1501 et seq.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [
+        [
+          "5",
+          "552"
+        ]
+      ],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "20",
+          "1501...1506",
+          0,
+          "Repealed. Pub. L. 111–340, title IV, § 401(a), Dec. 22, 2010, 124 Stat. 3604"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 45,
+      "part": "1701",
+      "head": "PART 1701-DISCLOSURE OF INFORMATION",
+      "sec_count": 7,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:46 U.S.C. 5115; Department of Homeland Security Delegation No. 0170.1.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        1,
+        0
+      ],
+      "rep_subst_sample": [
+        [
+          "46",
+          "5115",
+          1,
+          "Repealed. Pub. L. 101–595, title VI, § 603(5)(A), Nov. 16, 1990, 104 Stat. 2993]"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "46",
+          "5115",
+          1,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 101–595, title VI, § 603(5)(A), Nov. 16, 1990, 104 Stat. 2993]"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 46,
+      "part": "47",
+      "head": "PART 47-COMBINATION LOAD LINES",
+      "sec_count": 7,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "602",
+      "head": "PART 602-DEFINITIONS OF WORDS AND TERMS",
+      "sec_count": 2,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "611",
+      "head": "PART 611-DESCRIBING AGENCY NEEDS",
+      "sec_count": 7,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "614",
+      "head": "PART 614-SEALED BIDDING",
+      "sec_count": 10,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:22 U.S.C. 2658; 40 U.S.C. 486(c); 48 CFR Subpart 1.3.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "624",
+      "head": "PART 624-PROTECTION OF PRIVACY AND FREEDOM OF INFORMATION",
+      "sec_count": 1,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "625",
+      "head": "PART 625-FOREIGN ACQUISITION",
+      "sec_count": 6,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:22 U.S.C. 2658; 40 U.S.C. 486(c); 48 CFR Subpart 1.3.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "629",
+      "head": "PART 629-TAXES",
+      "sec_count": 10,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "634",
+      "head": "PART 634-MAJOR SYSTEM ACQUISITION",
+      "sec_count": 3,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "639",
+      "head": "PART 639-ACQUISITION OF INFORMATION TECHNOLOGY",
+      "sec_count": 2,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "641",
+      "head": "PART 641-ACQUISITION OF UTILITY SERVICES",
+      "sec_count": 1,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "643",
+      "head": "PART 643-CONTRACT MODIFICATIONS",
+      "sec_count": 4,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:22 U.S.C. 2658; 40 U.S.C. 486(c); 48 CFR 1.3.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "648",
+      "head": "PART 648-VALUE ENGINEERING",
+      "sec_count": 2,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "651",
+      "head": "PART 651-USE OF GOVERNMENT SOURCES BY CONTRACTORS",
+      "sec_count": 1,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:40 U.S.C. 486(c); 22 U.S.C. 2658.",
+      "citations_parsed": 2,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "22",
+          "2658",
+          0,
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "22",
+          "2658",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [
+        "40 U.S.C. 486(c)"
+      ],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 48,
+      "part": "653",
+      "head": "PART 653-FORMS",
+      "sec_count": 11,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:49 U.S.C. 20154 and 49 CFR 1.49.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        1,
+        0
+      ],
+      "rep_subst_sample": [
+        [
+          "49",
+          "20154",
+          1,
+          "Repealed. Pub. L. 114–94, div. A, title XI, § 11301(c)(1), Dec. 4, 2015, 129 Stat. 1648]"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "49",
+          "20154",
+          1,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 114–94, div. A, title XI, § 11301(c)(1), Dec. 4, 2015, 129 Stat. 1648]"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 49,
+      "part": "262",
+      "head": "PART 262-IMPLEMENTATION OF PROGRAM FOR CAPITAL GRANTS FOR RAIL LINE RELOCATION AND IMPROVEMENT PROJECTS",
+      "sec_count": 10,
+      "savings": {
+        "strong_savings_flag": false,
+        "strong_hits": []
+      },
+      "level": "DIV5"
+    }
+  ],
+  "high_interest_sub": [
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Sec. 8, 65 Stat. 75; 19 U.S.C. 1365.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "65 Stat"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "19",
+          "1365",
+          0,
+          "Repealed. Pub. L. 87–794, title II, § 257(e)(1), Oct. 11, 1962, 76 Stat. 882"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "19",
+          "1365",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 87–794, title II, § 257(e)(1), Oct. 11, 1962, 76 Stat. 882"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 7,
+      "part": "6",
+      "level": "DIV6",
+      "sub_n": "A",
+      "head": "Subpart A-General Provisions",
+      "sec_count": 8
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:Secs. 802(a), 815(c), and 817(d) of the Justice System Improvement Act of 1979, 42 U.S.C. 3701, et seq., as amended (Pub. L. 90-351, as amended by Pub. L. 93-83, Pub. L. 93-415, Pub. L. 94-503, and Pub. L. 96-157 (December 27, 1979) (JSIA) and Sec. 262 of the Juvenile Justice and Delinquency Prevention Act of 1974, as amended, 42 U.S.C. 5672 (Pub. L. 93-415, as amended by Pub. L. 95-115)).",
+      "citations_parsed": 2,
+      "non_usc_authorities": [
+        "Act of 1974",
+        "Act of 1979",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 12,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        12
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "3701",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 602, Oct. 12, 1984, 98 Stat. 2077"
+        ],
+        [
+          "42",
+          "3724",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 604(c), Oct. 12, 1984, 98 Stat. 2079"
+        ],
+        [
+          "42",
+          "3734",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 605(c), Oct. 12, 1984, 98 Stat. 2080"
+        ],
+        [
+          "42",
+          "3760...3762",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1111(b)(1), Jan. 5, 2006, 119 Stat. 3101"
+        ],
+        [
+          "42",
+          "3785",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1155(3), Jan. 5, 2006, 119 Stat. 3114"
+        ],
+        [
+          "42",
+          "3789o",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609B(e), Oct. 12, 1984, 98 Stat. 2093"
+        ],
+        [
+          "42",
+          "3793a",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ],
+        [
+          "42",
+          "3793b",
+          0,
+          "Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 12, 1984, 98 Stat. 2097"
+        ]
+      ],
+      "rep_recod_count": 5,
+      "rep_recod_sample": [
+        [
+          "42",
+          "3769...3769d",
+          0,
+          "See section 3791 of this title"
+        ],
+        [
+          "42",
+          "3781",
+          0,
+          "See section 10251 of Title 34"
+        ],
+        [
+          "42",
+          "3789a...3789c",
+          0,
+          "See section 10226(c) of Title 34"
+        ],
+        [
+          "42",
+          "3789h",
+          0,
+          "See section 10226(g) of Title 34"
+        ],
+        [
+          "42",
+          "3796gg-9",
+          0,
+          "See section 12511 of Title 34"
+        ]
+      ],
+      "editorial_count": 236,
+      "editorial_statuses": {
+        "transferred": 231,
+        "omitted": 5
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "3702",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3711",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712a",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712b",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "3712c",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "42",
+      "level": "DIV6",
+      "sub_n": "D",
+      "head": "Subpart D-Nondiscrimination in Federally Assisted Programs-Implementation of Section 815(c)(1) of the Justice System Improvement Act of 1979",
+      "sec_count": 15
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_PlusOther",
+      "auth_text": "Authority:42 U.S.C. 13701 et seq., as amended by Pub. L. 104-134.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 16,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        16
+      ],
+      "rep_subst_sample": [
+        [
+          "42",
+          "13751...13758",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1154(b)(1), Jan. 5, 2006, 119 Stat. 3113"
+        ],
+        [
+          "42",
+          "13792",
+          0,
+          "Repealed. Pub. L. 105–277, div. A, § 101(f) [title VIII, § 301(d)], Oct. 21, 1998, 112 Stat. 2681–337, 2681–410"
+        ],
+        [
+          "42",
+          "13801",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1154(b)(2), Jan. 5, 2006, 119 Stat. 3113"
+        ],
+        [
+          "42",
+          "13802",
+          0,
+          "Repealed. Pub. L. 109–162, title XI, § 1154(b)(2), Jan. 5, 2006, 119 Stat. 3113"
+        ],
+        [
+          "42",
+          "13973",
+          0,
+          "Repealed. Pub. L. 113–4, title V, § 501(b)(1), Mar. 7, 2013, 127 Stat. 101"
+        ],
+        [
+          "42",
+          "14043...14043a-3",
+          0,
+          "Repealed. Pub. L. 113–4, title I, § 104(b), Mar. 7, 2013, 127 Stat. 76"
+        ],
+        [
+          "42",
+          "14043c-1...14043c-3",
+          0,
+          "Repealed. Pub. L. 113–4, title III, § 302, Mar. 7, 2013, 127 Stat. 84"
+        ],
+        [
+          "42",
+          "14043d-3",
+          0,
+          "Repealed. Pub. L. 113–4, title IV, § 402(b)(1), Mar. 7, 2013, 127 Stat. 95"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 222,
+      "editorial_statuses": {
+        "transferred": 192,
+        "omitted": 30
+      },
+      "editorial_sample": [
+        [
+          "42",
+          "13701",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13702",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13703",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13704",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13705",
+          "transferred",
+          0
+        ],
+        [
+          "42",
+          "13706",
+          "transferred",
+          0
+        ]
+      ],
+      "literal_single_subst_rep": [],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 28,
+      "part": "91",
+      "level": "DIV6",
+      "sub_n": "C",
+      "head": "Subpart C-Correctional Facilities on Tribal Lands",
+      "sec_count": 4
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:16 U.S.C. 4711; Department of Homeland Security Delegation No. 0170.1.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "4711",
+          0,
+          "Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i), Dec. 4, 2018, 132 Stat. 4354"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "16",
+          "4711",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i), Dec. 4, 2018, 132 Stat. 4354"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 33,
+      "part": "151",
+      "level": "DIV6",
+      "sub_n": "C",
+      "head": "Subpart C-Ballast Water Management for Control of Nonindigenous Species in the Great Lakes and Hudson River",
+      "sec_count": 14
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:16 U.S.C. 4711; Department of Homeland Security Delegation No. 0170.1(II)(57).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "4711",
+          0,
+          "Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i), Dec. 4, 2018, 132 Stat. 4354"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "16",
+          "4711",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i), Dec. 4, 2018, 132 Stat. 4354"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 33,
+      "part": "151",
+      "level": "DIV6",
+      "sub_n": "D",
+      "head": "Subpart D-Ballast Water Management for Control of Nonindigenous Species in Waters of the United States",
+      "sec_count": 19
+    },
+    {
+      "bucket": "Zero-Basis_Substantive_WithOtherAuth",
+      "auth_text": "Authority:Pub. L. 102-307, 106 Stat. 267 (2 U.S.C. 179).",
+      "citations_parsed": 1,
+      "non_usc_authorities": [
+        "106 Stat",
+        "Pub. L"
+      ],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "2",
+          "179",
+          0,
+          "Repealed. Pub. L. 104–285, title I, § 114, Oct. 11, 1996, 110 Stat. 3382"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "2",
+          "179",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 104–285, title I, § 114, Oct. 11, 1996, 110 Stat. 3382"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 36,
+      "part": "704",
+      "level": "DIV8",
+      "sub_n": "§ 704.1",
+      "head": "§ 704.1 Films selected for inclusion in the National Film Registry.",
+      "sec_count": 0
+    },
+    {
+      "bucket": "Zero-Basis_Substantive",
+      "auth_text": "Authority:16 U.S.C. 4711; Department of Homeland Security Delegation No. 0170.1.",
+      "citations_parsed": 1,
+      "non_usc_authorities": [],
+      "has_app_ref": false,
+      "approx_ranges": 0,
+      "living_subst_count": 0,
+      "living_strict_hk": [],
+      "living_broad_proc": [],
+      "rep_subst_count": 1,
+      "rep_subst_pos_vs_nonpos": [
+        0,
+        1
+      ],
+      "rep_subst_sample": [
+        [
+          "16",
+          "4711",
+          0,
+          "Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i), Dec. 4, 2018, 132 Stat. 4354"
+        ]
+      ],
+      "rep_recod_count": 0,
+      "rep_recod_sample": [],
+      "editorial_count": 0,
+      "editorial_statuses": {},
+      "editorial_sample": [],
+      "literal_single_subst_rep": [
+        [
+          "16",
+          "4711",
+          0,
+          "repealed_substantive_candidate",
+          "",
+          "Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i), Dec. 4, 2018, 132 Stat. 4354"
+        ]
+      ],
+      "literal_single_recod": [],
+      "missing_cits": [],
+      "note_cits": [],
+      "sub_repealed": [],
+      "title": 46,
+      "part": "162",
+      "level": "DIV6",
+      "sub_n": "162.060",
+      "head": "Subpart 162.060-Ballast Water Management Systems",
+      "sec_count": 20
+    }
+  ]
+}

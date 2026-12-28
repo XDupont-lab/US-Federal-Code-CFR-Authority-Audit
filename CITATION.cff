@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or analytical outputs, please cite this repository as below."
+title: "US-Federal-Code-CFR-Authority-Audit: Deterministic Audit of eCFR Authority Citations Against the U.S. Code"
+type: software
+authors:
+  - family-names: "Dupont"
+    given-names: "Xander"
+    orcid: "https://orcid.org/0009-0007-6708-5642"
+date-released: "2026-12-28"
+version: "1.0.0"
+repository-code: "https://github.com/XDupont-lab/US-Federal-Code-CFR-Authority-Audit"
+license: "MIT"
+keywords:
+  - us-code
+  - ecfr
+  - administrative-law
+  - statutory-authority
+  - uslm-xml
+  - editorial-drift
+  - loper-bright
+  - legal-informatics
+abstract: "A reproducible cross-reference audit matching all 49 active titles of the Electronic Code of Federal Regulations (eCFR; 9,708 DIV5 Parts, 227,294 sections) against all 58 USLM XML files of the U.S. Code (release 119-154), separating verified orphaned regulations, statutory savings transitions, silent recodifications, and editorial citation drift."
