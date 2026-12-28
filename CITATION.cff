@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-6708-5642"
 date-released: "2026-12-28"
 version: "1.0.0"
+doi: "10.5281/zenodo.25701965"
 repository-code: "https://github.com/XDupont-lab/US-Federal-Code-CFR-Authority-Audit"
 license: "MIT"
 keywords:

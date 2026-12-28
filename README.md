@@ -1,8 +1,10 @@
 # US-Federal-Code-CFR-Authority-Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25701965.svg)](https://doi.org/10.5281/zenodo.25701965)
+
 > Deterministic, reproducible audit of statutory `<AUTH>` citations across all 49 active titles of the Electronic Code of Federal Regulations (eCFR) against the U.S. Code (USLM XML, OLRC release `119-154`).
 
-*Release status:* `v1.0.0` (two-round audited local reproducible release; Zenodo DOI deposit prepared via `.zenodo.json`, pending upload approval).
+*Release status:* `v1.0.0` published on GitHub and archived on Zenodo ([`10.5281/zenodo.25701965`](https://doi.org/10.5281/zenodo.25701965); concept DOI `10.5281/zenodo.25701964`).
 
 ## Overview
 
@@ -109,7 +111,8 @@ python scripts/04_export_four_buckets.py
 
 ## Citation & Licensing
 
+- **Archived Release (`v1.0.0`):** Zenodo DOI [`10.5281/zenodo.25701965`](https://doi.org/10.5281/zenodo.25701965) (concept DOI `10.5281/zenodo.25701964`). See [`CITATION.cff`](CITATION.cff).
+- **Release Archive:** `US-Federal-Code-CFR-Authority-Audit-v1.0.0.zip` (`22` files, `146,703` bytes, SHA-256 `8b32a6c366298db4f1e6f0b4c587e51098470bf9755f2690c89c80c32026db8e`).
 - **Code (`scripts/`):** MIT License.
 - **Documentation & Outputs (`README.md`, `methods/`, `docs/`, `results/`):** CC BY 4.0.
 - **Upstream U.S. Code & eCFR XML:** U.S. Government public domain (`17 U.S.C. 105`), not redistributed in Git.
-- **Citation:** See [`CITATION.cff`](CITATION.cff) (Xander Dupont, ORCID `0009-0007-6708-5642`, `v1.0.0`; Zenodo DOI pending upload).
